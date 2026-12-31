@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "notes": "Compare sua build de Path of Exile 2 com a de um guia: itens, gemas, árvore passiva, dano e defesa.\nVeja sugestões do que melhorar primeiro, com preços quando houver.\nTeste trocas de itens, gemas e nós em uma cópia, sem mexer na build original.\nSimule crafting. As chances são estimativas da comunidade, não números oficiais.\nOs cálculos usam o Path of Building e podem não bater exatamente com o jogo.\nO app avisa quando há versão nova. Se você não atualizar na hora, ele atualiza na próxima vez que abrir.\nSuas builds e notas ficam no seu computador. O app nunca pede a senha do jogo.\nProjeto de fã, sem afiliação com a Grinding Gear Games.",
+  "pub_date": "2026-12-31T22:35:09.144Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRTlHMUU4OXYvRHh5bFhqMzdiUW0xUGlXQlFua1k0ZDZGQWdwZmlJQ3VrMlVHeW9DZVNJWlltMUxUUkZwVGU2bEVrcHhtV2h6K29rWjJSdHNvOTNuQ0RnRGpaaVgwaVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzU2NTA5CWZpbGU6YnVzc29sYS1kby1leGlsYWRvLTAuMS4wLXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4wCjR2amhXNzBHZHdCVWhmR1Y4a2IzOTJuRUFTdEdWMm9vQXRGY1BwWEFrQkFtUUdhSGJ2aGhNeU05OVNZSm1xZzRiU1l6TEttVjN6VjVZYUd0cXliM0J3PT0K",
+      "url": "https://github.com/AsttachDev/bussola-do-exilado-download/releases/download/app-0.1.0/bussola-do-exilado-0.1.0-setup.exe"
+    }
+  }
+}

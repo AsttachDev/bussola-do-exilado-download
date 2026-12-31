@@ -1,0 +1,53 @@
+{
+  "formatVersion": 1,
+  "app": {
+    "part": "app",
+    "version": "0.1.0",
+    "publishedAt": "2026-12-31T22:35:09.144Z",
+    "notes": {
+      "pt-BR": [
+        "Compare sua build de Path of Exile 2 com a de um guia: itens, gemas, árvore passiva, dano e defesa.",
+        "Veja sugestões do que melhorar primeiro, com preços quando houver.",
+        "Teste trocas de itens, gemas e nós em uma cópia, sem mexer na build original.",
+        "Simule crafting. As chances são estimativas da comunidade, não números oficiais.",
+        "Os cálculos usam o Path of Building e podem não bater exatamente com o jogo.",
+        "O app avisa quando há versão nova. Se você não atualizar na hora, ele atualiza na próxima vez que abrir.",
+        "Suas builds e notas ficam no seu computador. O app nunca pede a senha do jogo.",
+        "Projeto de fã, sem afiliação com a Grinding Gear Games."
+      ],
+      "en": [
+        "Compare your Path of Exile 2 build with a guide's: items, gems, passive tree, damage and defence.",
+        "See what to improve first, with prices when available.",
+        "Try item, gem and passive changes on a copy, without touching your original build.",
+        "Simulate crafting. The odds are community estimates, not official numbers.",
+        "Calculations use Path of Building and may not match the game exactly.",
+        "The app tells you when there is a new version. If you don't update right away, it updates the next time you open it.",
+        "Your builds and notes stay on your computer. The app never asks for your game password.",
+        "Fan project, not affiliated with Grinding Gear Games."
+      ]
+    },
+    "url": "https://github.com/AsttachDev/bussola-do-exilado-download/releases/download/app-0.1.0/bussola-do-exilado-0.1.0-setup.exe",
+    "sizeBytes": 30114452,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRTlHMUU4OXYvRHh5bFhqMzdiUW0xUGlXQlFua1k0ZDZGQWdwZmlJQ3VrMlVHeW9DZVNJWlltMUxUUkZwVGU2bEVrcHhtV2h6K29rWjJSdHNvOTNuQ0RnRGpaaVgwaVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzU2NTA5CWZpbGU6YnVzc29sYS1kby1leGlsYWRvLTAuMS4wLXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4wCjR2amhXNzBHZHdCVWhmR1Y4a2IzOTJuRUFTdEdWMm9vQXRGY1BwWEFrQkFtUUdhSGJ2aGhNeU05OVNZSm1xZzRiU1l6TEttVjN6VjVZYUd0cXliM0J3PT0K",
+    "minAppVersion": null,
+    "changesDatabase": false
+  },
+  "engine": {
+    "part": "engine",
+    "version": "0.28.0-1",
+    "publishedAt": "2026-12-31T22:35:10.422Z",
+    "notes": {
+      "pt-BR": [
+        "Primeira versão do motor com atualização própria."
+      ],
+      "en": [
+        "First engine version with its own updates."
+      ]
+    },
+    "url": "https://github.com/AsttachDev/bussola-do-exilado-download/releases/download/motor-0.28.0-1/bussola-motor-0.28.0-1.zip",
+    "sizeBytes": 6307150,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRTlHMUU4OXYvRHdtVndVWFFocEtQMko4a2NMOEdKVDBCTnA3OTlnTVdZN0NpV2lCRUxOUWZGeGN2SEJVc2RCSGxLcDdocndpUzB2ZWdFUW4xYjZWQ1htVlY3M0NjV3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzU2NTEwCWZpbGU6YnVzc29sYS1tb3Rvci0wLjI4LjAtMS56aXAJdmVyc2lvbjowLjI4LjAtMQorbUIxVjB3L3dXQU1xa0N6V2M2UUFjN2o2QVJZRVNtWFUxd2JwQ3pGT1lqN1JHMFJ0MDB3ZTFJcExPNWwrcmQ2dE9mS0J6U0crU1dwODc5bWN4eUlEdz09Cg==",
+    "minAppVersion": "0.1.0",
+    "changesDatabase": false
+  }
+}
