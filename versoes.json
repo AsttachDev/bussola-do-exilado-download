@@ -2,51 +2,57 @@
   "formatVersion": 1,
   "app": {
     "part": "app",
-    "version": "0.1.0",
-    "publishedAt": "2026-12-31T22:35:09.144Z",
+    "version": "0.2.0",
+    "publishedAt": "2027-01-01T18:20:23.757Z",
     "notes": {
       "pt-BR": [
-        "Compare sua build de Path of Exile 2 com a de um guia: itens, gemas, árvore passiva, dano e defesa.",
-        "Veja sugestões do que melhorar primeiro, com preços quando houver.",
-        "Teste trocas de itens, gemas e nós em uma cópia, sem mexer na build original.",
-        "Simule crafting. As chances são estimativas da comunidade, não números oficiais.",
-        "Os cálculos usam o Path of Building e podem não bater exatamente com o jogo.",
-        "O app avisa quando há versão nova. Se você não atualizar na hora, ele atualiza na próxima vez que abrir.",
-        "Suas builds e notas ficam no seu computador. O app nunca pede a senha do jogo.",
-        "Projeto de fã, sem afiliação com a Grinding Gear Games."
+        "Recomendações sem guia: o app testa gemas, árvore passiva, itens, joias e patuás na sua build e mostra o que mais rende. A análise leva alguns minutos, e dá para cancelar e continuar.",
+        "Você escolhe o peso entre dano e defesa, e marca cada sugestão como para fazer, feita ou descartada.",
+        "Tela nova de Joias: quanto vale cada uma, o que procurar em cada soquete e se compensa abrir um soquete novo.",
+        "As joias aparecem nos soquetes da árvore, e cada soquete tem nome no lugar do número.",
+        "Atualizar build: veja o que mudou pelo link, código ou arquivo do Path of Building e aplique com um clique. Dá para voltar às 5 últimas versões.",
+        "Busca no trade a partir da sugestão, com os modificadores que mais pesam já marcados. O app só abre o site, não compra nem consulta preços por você.",
+        "Colar item: compare vários itens copiados, por ganho ou por ganho pelo preço.",
+        "A extensão do trade vem junto do app. Siga o guia em Ajustes uma vez só. No Firefox ela ainda não funciona.",
+        "Suas builds e notas continuam no seu computador. Antes de mudar o banco de dados, o app guarda uma cópia."
       ],
       "en": [
-        "Compare your Path of Exile 2 build with a guide's: items, gems, passive tree, damage and defence.",
-        "See what to improve first, with prices when available.",
-        "Try item, gem and passive changes on a copy, without touching your original build.",
-        "Simulate crafting. The odds are community estimates, not official numbers.",
-        "Calculations use Path of Building and may not match the game exactly.",
-        "The app tells you when there is a new version. If you don't update right away, it updates the next time you open it.",
-        "Your builds and notes stay on your computer. The app never asks for your game password.",
-        "Fan project, not affiliated with Grinding Gear Games."
+        "Recommendations without a guide: the app tests gems, passive tree, items, jewels and charms on your build and shows what helps most. The analysis takes a few minutes, and you can cancel and continue.",
+        "You choose the weight between damage and defence, and mark each suggestion as to do, done or dismissed.",
+        "New Jewels screen: what each one is worth, what to look for in each socket and whether opening a new socket pays off.",
+        "Jewels now show in the passive tree sockets, and each socket has a name instead of a number.",
+        "Update build: see what changed from the Path of Building link, code or file and apply it with one click. You can go back to the last 5 versions.",
+        "Trade search from a suggestion, with the modifiers that matter most already selected. The app only opens the site; it doesn't buy or check prices for you.",
+        "Paste item: compare several copied items, by gain or by gain for the price.",
+        "The trade extension now comes with the app. Follow the guide in Settings just once. It doesn't work on Firefox yet.",
+        "Your builds and notes stay on your computer. Before changing the database, the app keeps a copy."
       ]
     },
-    "url": "https://github.com/AsttachDev/bussola-do-exilado-download/releases/download/app-0.1.0/bussola-do-exilado-0.1.0-setup.exe",
-    "sizeBytes": 30114452,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRTlHMUU4OXYvRHh5bFhqMzdiUW0xUGlXQlFua1k0ZDZGQWdwZmlJQ3VrMlVHeW9DZVNJWlltMUxUUkZwVGU2bEVrcHhtV2h6K29rWjJSdHNvOTNuQ0RnRGpaaVgwaVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzU2NTA5CWZpbGU6YnVzc29sYS1kby1leGlsYWRvLTAuMS4wLXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4wCjR2amhXNzBHZHdCVWhmR1Y4a2IzOTJuRUFTdEdWMm9vQXRGY1BwWEFrQkFtUUdhSGJ2aGhNeU05OVNZSm1xZzRiU1l6TEttVjN6VjVZYUd0cXliM0J3PT0K",
+    "url": "https://github.com/AsttachDev/bussola-do-exilado-download/releases/download/app-0.2.0/bussola-do-exilado-0.2.0-setup.exe",
+    "sizeBytes": 30214390,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRTlHMUU4OXYvRDZhN3d0ZG9Ienh3OTFiNjRheHFOQm1zSXc3MUJsM3JWVHhMWE5CRTNKQTBXemVIdFI3dm5uWWI5cjJ4N3hWYWxFZitIUU5Xa3JCaUY0TDlNa3VRd0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI3NjM1CWZpbGU6YnVzc29sYS1kby1leGlsYWRvLTAuMi4wLXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wCk95dER6UGxBNjZYQlJ0MUYzajlwUmNxbXg4U3dvaFEzaXRzalhtdDA5eEk5dEtCejVlbVFwNk4rZGJmMEtPeXhwOHVocm9iQmpRcDBkWk1oQlF2YURBPT0K",
     "minAppVersion": null,
-    "changesDatabase": false
+    "changesDatabase": true
   },
   "engine": {
     "part": "engine",
-    "version": "0.28.0-1",
-    "publishedAt": "2026-12-31T22:35:10.422Z",
+    "version": "0.28.0-2",
+    "publishedAt": "2027-01-01T18:20:37.103Z",
     "notes": {
       "pt-BR": [
-        "Primeira versão do motor com atualização própria."
+        "O motor agora diz quais suportes servem em cada skill e o que cada gema exige para funcionar.",
+        "Ele também mede trocas de pontos na árvore passiva bem mais rápido.",
+        "E testa os itens únicos que cabem em cada lugar."
       ],
       "en": [
-        "First engine version with its own updates."
+        "The engine now tells which supports fit each skill and what each gem needs to work.",
+        "It also measures passive tree swaps much faster.",
+        "And it tests the unique items that fit each slot."
       ]
     },
-    "url": "https://github.com/AsttachDev/bussola-do-exilado-download/releases/download/motor-0.28.0-1/bussola-motor-0.28.0-1.zip",
-    "sizeBytes": 6307150,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRTlHMUU4OXYvRHdtVndVWFFocEtQMko4a2NMOEdKVDBCTnA3OTlnTVdZN0NpV2lCRUxOUWZGeGN2SEJVc2RCSGxLcDdocndpUzB2ZWdFUW4xYjZWQ1htVlY3M0NjV3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzU2NTEwCWZpbGU6YnVzc29sYS1tb3Rvci0wLjI4LjAtMS56aXAJdmVyc2lvbjowLjI4LjAtMQorbUIxVjB3L3dXQU1xa0N6V2M2UUFjN2o2QVJZRVNtWFUxd2JwQ3pGT1lqN1JHMFJ0MDB3ZTFJcExPNWwrcmQ2dE9mS0J6U0crU1dwODc5bWN4eUlEdz09Cg==",
+    "url": "https://github.com/AsttachDev/bussola-do-exilado-download/releases/download/motor-0.28.0-2/bussola-motor-0.28.0-2.zip",
+    "sizeBytes": 6310737,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRTlHMUU4OXYvRHprN0tkMVFZQmRYYi9YTDR6M3pQT2plK2Q1SEhOT0tYNkF5MGhQaCs5YStYZ3ViTHZsUUpRNzJpalE3MU8yYmVtUWxHcTBNTm9pc0wvMmRsNCtjcmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI3NjQ1CWZpbGU6YnVzc29sYS1tb3Rvci0wLjI4LjAtMi56aXAJdmVyc2lvbjowLjI4LjAtMgpQWDBud0pCZEEwN1FzTWVmRXpiZGQrS1dsVVZKeDQ3OEpmU1lvdmszUm5EdmNZOEpGL0FubExLSG1NeExKQUtRcW9KM0lTMVBERGR0QlRHbmNFVlFDUT09Cg==",
     "minAppVersion": "0.1.0",
     "changesDatabase": false
   }
