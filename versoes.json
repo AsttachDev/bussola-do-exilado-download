@@ -2,37 +2,39 @@
   "formatVersion": 1,
   "app": {
     "part": "app",
-    "version": "0.2.0",
-    "publishedAt": "2027-01-01T18:20:23.757Z",
+    "version": "0.3.0",
+    "publishedAt": "2027-01-02T01:13:42.014Z",
     "notes": {
       "pt-BR": [
-        "Recomendações sem guia: o app testa gemas, árvore passiva, itens, joias e patuás na sua build e mostra o que mais rende. A análise leva alguns minutos, e dá para cancelar e continuar.",
-        "Você escolhe o peso entre dano e defesa, e marca cada sugestão como para fazer, feita ou descartada.",
-        "Tela nova de Joias: quanto vale cada uma, o que procurar em cada soquete e se compensa abrir um soquete novo.",
-        "As joias aparecem nos soquetes da árvore, e cada soquete tem nome no lugar do número.",
-        "Atualizar build: veja o que mudou pelo link, código ou arquivo do Path of Building e aplique com um clique. Dá para voltar às 5 últimas versões.",
-        "Busca no trade a partir da sugestão, com os modificadores que mais pesam já marcados. O app só abre o site, não compra nem consulta preços por você.",
-        "Colar item: compare vários itens copiados, por ganho ou por ganho pelo preço.",
-        "A extensão do trade vem junto do app. Siga o guia em Ajustes uma vez só. No Firefox ela ainda não funciona.",
-        "Suas builds e notas continuam no seu computador. Antes de mudar o banco de dados, o app guarda uma cópia."
+        "Guias com várias versões: escolha o arquivo do “Download Build File” do Mobalytics e compare com a versão que quiser, como a do começo ou a do fim do jogo.",
+        "Monte um guia dentro do app, com itens, gemas, árvore e joias, quando ele não tiver arquivo nem código. O que você não preencher aparece como “não informado” e não conta como diferença.",
+        "Para ver dano e defesa de um guia que veio de arquivo, ligue o código do Path of Building dele. O app acha de qual versão é o código. Guia montado à mão não tem esses números.",
+        "Os números do motor agora aparecem mesmo quando não batem com os salvos no Path of Building, com um aviso que explica. Antes eles ficavam escondidos.",
+        "A chance de bloqueio aparece junto das outras defesas, e o terceiro anel da Ritualist tem lugar próprio.",
+        "Os itens mostram os soquetes, o que está em cada um e o efeito de cada peça. Quando não dá para saber, o app diz.",
+        "Crafting: veja os materiais usados, o gasto estimado e a diferença para comprar o item pronto, com o preço que você informar.",
+        "Crafting: a corrupção agora é sempre sorteada, como no jogo, e só com resultados confirmados. As chances do jogo não são públicas, então as regras usadas aparecem na tela.",
+        "Com o app em português, os nomes dos itens também ficam em português, quando há tradução oficial.",
+        "Uniques: escolha a categoria digitando ou rolando a lista. Na árvore, a busca leva você até o nó."
       ],
       "en": [
-        "Recommendations without a guide: the app tests gems, passive tree, items, jewels and charms on your build and shows what helps most. The analysis takes a few minutes, and you can cancel and continue.",
-        "You choose the weight between damage and defence, and mark each suggestion as to do, done or dismissed.",
-        "New Jewels screen: what each one is worth, what to look for in each socket and whether opening a new socket pays off.",
-        "Jewels now show in the passive tree sockets, and each socket has a name instead of a number.",
-        "Update build: see what changed from the Path of Building link, code or file and apply it with one click. You can go back to the last 5 versions.",
-        "Trade search from a suggestion, with the modifiers that matter most already selected. The app only opens the site; it doesn't buy or check prices for you.",
-        "Paste item: compare several copied items, by gain or by gain for the price.",
-        "The trade extension now comes with the app. Follow the guide in Settings just once. It doesn't work on Firefox yet.",
-        "Your builds and notes stay on your computer. Before changing the database, the app keeps a copy."
+        "Guides with several versions: pick the Mobalytics “Download Build File” and compare with the version you want, such as early game or end game.",
+        "Put a guide together inside the app, with items, gems, passive tree and jewels, when it has no file or code. Anything you leave out shows as “not informed” and doesn't count as a difference.",
+        "To see damage and defence for a guide that came from a file, link its Path of Building code. The app finds which version the code belongs to. Guides put together by hand don't have these numbers.",
+        "Engine numbers now show even when they don't match the ones saved in Path of Building, with a notice that explains why. They used to be hidden.",
+        "Block chance now shows with the other defences, and the Ritualist's third ring has its own slot.",
+        "Items show their sockets, what is in each one and what each piece does. When there is no way to know, the app says so.",
+        "Crafting: see the materials used, the estimated cost and the difference from buying the finished item, at the price you enter.",
+        "Crafting: corruption is now always random, as in the game, and only with confirmed results. The game's odds aren't public, so the rules used are shown on screen.",
+        "With the app in Portuguese, item names are in Portuguese too, when there is an official translation.",
+        "Uniques: pick a category by typing or scrolling. In the passive tree, search takes you to the node."
       ]
     },
-    "url": "https://github.com/AsttachDev/bussola-do-exilado-download/releases/download/app-0.2.0/bussola-do-exilado-0.2.0-setup.exe",
-    "sizeBytes": 30214390,
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRTlHMUU4OXYvRDZhN3d0ZG9Ienh3OTFiNjRheHFOQm1zSXc3MUJsM3JWVHhMWE5CRTNKQTBXemVIdFI3dm5uWWI5cjJ4N3hWYWxFZitIUU5Xa3JCaUY0TDlNa3VRd0EwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI3NjM1CWZpbGU6YnVzc29sYS1kby1leGlsYWRvLTAuMi4wLXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wCk95dER6UGxBNjZYQlJ0MUYzajlwUmNxbXg4U3dvaFEzaXRzalhtdDA5eEk5dEtCejVlbVFwNk4rZGJmMEtPeXhwOHVocm9iQmpRcDBkWk1oQlF2YURBPT0K",
+    "url": "https://github.com/AsttachDev/bussola-do-exilado-download/releases/download/app-0.3.0/bussola-do-exilado-0.3.0-setup.exe",
+    "sizeBytes": 30379734,
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTRTlHMUU4OXYvRDlZZENqQzRZdnRyWWovUTJFdXJqWVliSUtWUkFMSyt2NmZMWSt0Vm9xY0N5NlFzZkJ0dFBkdUNXdW9ibHBYRlRuZnRNcWlneHd5SUQ1UC95VWNkYUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUyNDIyCWZpbGU6YnVzc29sYS1kby1leGlsYWRvLTAuMy4wLXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wCkxQb3dCRlhQWUdMeE9VK2QvMDk5dFZnNjczZVljNStLRVRzMGVtcEtseUtIaTROZGw4b1B6dW9Rd1RIMUh6dFJzWDVWVnVxN2FwNXhDVEFHa25oSUFnPT0K",
     "minAppVersion": null,
-    "changesDatabase": true
+    "changesDatabase": false
   },
   "engine": {
     "part": "engine",
